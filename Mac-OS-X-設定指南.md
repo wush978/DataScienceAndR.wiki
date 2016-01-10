@@ -32,6 +32,14 @@ library(swirl)
 ## 如果是更新的話，請執行下列兩行
 # delete_progress("<user>")  # 練習 swirl 的名字，Ex. wush
 # uninstall_all_courses()
-library(swirl)
 install_course_github("wush978", "DataScienceAndR", "course")
 ```
+
+如果看到：
+
+```sh
+perl is deprecated. Please use regexp instead
+There were 50 or more warnings (use warnings() to see the first 50)
+```
+
+請不用太緊張，直接進入課程即可。
