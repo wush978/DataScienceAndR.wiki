@@ -33,6 +33,5 @@ library(swirl)
 ## 如果是更新的話，請執行下列兩行
 # delete_progress("<user>")  # 練習 swirl 的名字，Ex. wush
 # uninstall_all_courses()
-library(swirl)
 install_course_github("wush978", "DataScienceAndR", "course")
 ```
