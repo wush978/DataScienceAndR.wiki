@@ -61,4 +61,8 @@ perl is deprecated. Please use regexp instead
 There were 50 or more warnings (use warnings() to see the first 50)
 ```
 
+或是
+
+![](http://i.imgur.com/1YjcNSP.jpg)
+
 請不用太緊張，直接進入課程即可。
