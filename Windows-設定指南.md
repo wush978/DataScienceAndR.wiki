@@ -15,24 +15,42 @@
 
 - [Rstudio Inc.](https://www.rstudio.com/)
 
-## 安裝必要的R 套件
+## 設定R 的環境
 
-請安裝R 社群維護的swirl 套件：
+### 自動
+
+請同學直接在R 中輸入：
 
 ```r
-
-install.packages(c('swirl', 'curl'), repos = 'http://taiwanrusergroup.github.io/R')
+source("http://wush978.github.io/R/init-swirl.R")
 ```
 
-## 安裝swirl 課程
+### 手動
+
+#### 安裝必要的R 套件
+
+請安裝我針對本課程所修改過的swirl套件：
+
+```r
+repos <- "http://wush978.github.io/R"
+pkgs.info <- available.packages(contriburl = contrib.url(repos, "source"))
+pkgs <- tools:::.extract_dependency_package_names(pkgs.info["swirl","Imports"])
+invisible(lapply(pkgs, function(pkg) {
+  utils::install.packages(pkg, repos = repos)
+}))
+utils::install.packages("swirl", repos = repos, type = "source")
+```
+
+#### 安裝swirl 課程
 
 請安裝我撰寫的swirl課程：
 
 ```r
 library(swirl)
-## 如果是更新的話，請執行下列兩行
-# delete_progress("<user>")  # 練習 swirl 的名字，Ex. wush
-# uninstall_all_courses()
+library(curl)
+# 如果有之前的課程內容，先移除
+try(uninstall_course("DataScienceAndR"), silent=TRUE)
+# 安裝最新的課程
 install_course_github("wush978", "DataScienceAndR", "course")
 ```
 
