@@ -14,10 +14,10 @@
 
 ![](http://imgur.com/IHm04sD.png)
 
-## `semi_join`
-
-![](http://i.imgur.com/M2UF1mM.png)
-
 ## `anti_join`
 
 ![](http://imgur.com/QxcF0Fk.png)
+
+## `semi_join`
+
+![](http://i.imgur.com/M2UF1mM.png)
