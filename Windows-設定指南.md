@@ -33,11 +33,6 @@ source("http://wush978.github.io/R/init-swirl.R")
 
 ```r
 repos <- "http://wush978.github.io/R"
-pkgs.info <- available.packages(contriburl = contrib.url(repos, "source"))
-pkgs <- tools:::.extract_dependency_package_names(pkgs.info["swirl","Imports"])
-invisible(lapply(pkgs, function(pkg) {
-  utils::install.packages(pkg, repos = repos)
-}))
 utils::install.packages("swirl", repos = repos, type = "source")
 ```
 
