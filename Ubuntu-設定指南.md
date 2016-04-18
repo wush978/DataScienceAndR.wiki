@@ -9,15 +9,25 @@ sudo apt-get install -y r-base libcurl4-openssl-dev libxml2-dev
 ```
 
 範例：(Ubuntu bash on windwos 10 亦測試成功)
+
 (1)檢查 ubuntu 版本指令：    lsb_release -a
+
 執行後結果如下：
+
 Distributor ID: Ubuntu
+
 Description: Ubuntu 14.04.4 LTS
+
 Release: 14.04
+
 Codename: trusty
+
 可知 codename 為 "trusty"
+
 (2)編輯 /etc/apt/sources.list (例：vim /etc/apt/sources.list ) 新增文字
+
 deb http://cran.csie.ntu.edu.tw/bin/linux/ubuntu trusty/ 
+
 注意：/ubuntu trusty/ 中間有一個空白
 
 ### 參考連結：
