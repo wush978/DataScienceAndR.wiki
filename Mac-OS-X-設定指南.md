@@ -1,6 +1,6 @@
 ## 安裝R
 
-請下載[R 3.2.3的Mac OS X安裝檔](http://cran.csie.ntu.edu.tw/bin/macosx/R-3.2.3.pkg)並安裝。
+請下載[R 3.3.0的Mac OS X安裝檔](http://cran.csie.ntu.edu.tw/bin/macosx/R-3.3.0.pkg)並安裝。
 
 ### 參考連結：
 
