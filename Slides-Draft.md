@@ -1,0 +1,6 @@
+- [進擊的R語言](https://wush978.github.io/DataScienceAndR/slide/Introduction-of-R.html)
+- [上手R語言]()
+- [自學R語言]()
+- [swirl補充教材]()
+- [R語言的資料型態]()
+- [R語言的物件拆解]()
