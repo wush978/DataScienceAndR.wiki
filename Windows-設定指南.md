@@ -1,3 +1,5 @@
+請檢查使用者名稱是否包含中文。如果包含中文，請參考[Windows中文使用者與Rstudio的環境變數調校]做調整，或是另外只使用英文與數字建立新的使用者名稱做操作。
+
 ## 安裝R
 
 請下載[R 3.2.3的Windows安裝檔](http://cran.csie.ntu.edu.tw/bin/windows/base/R-3.2.3-win.exe)並安裝。
