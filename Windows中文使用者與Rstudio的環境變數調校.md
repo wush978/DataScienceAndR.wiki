@@ -1,7 +1,7 @@
 由於路徑包含中文時，Rstudio容易產生各種錯誤，所以建議使用者調整以下兩個環境變數：
 
 1. TMP
-2. R_LIBS_USERS
+2. R_LIBS_USER
 
 以下以Windows7為範例:
 
