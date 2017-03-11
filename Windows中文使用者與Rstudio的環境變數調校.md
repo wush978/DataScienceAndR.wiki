@@ -26,4 +26,5 @@
 
     ![](http://i.imgur.com/wZTW0Tk.png)
 
-之後在Rstudio中應該可以正常運作R語言翻轉教室
+重新啟動R或Rstudio後應該可以正常運作, 包含R語言翻轉教室
+若仍有錯誤請回報至 <https://gitter.im/wush978/DataScienceAndR>
