@@ -8,7 +8,7 @@
 1. 透過檔案管理員，在`C:\`建立新的資料夾: 
     - `C:\R\tmp`
     - `C:\R\library`
-1. 在開始功能表輸入`environment`後選擇`編輯您的帳戶的環境變數` 
+1. 在開始功能表輸入`environment`或`編輯您的帳戶的環境變數`後選擇`編輯您的帳戶的環境變數` 
 
     ![](http://i.imgur.com/5xVr6zn.png)
 
