@@ -1,4 +1,4 @@
-請檢查使用者名稱是否包含中文。如果包含中文，請參考[Windows中文使用者與Rstudio的環境變數調校](windows-rstudio.md)做調整，或是另外只使用英文與數字建立新的使用者名稱做操作。
+請檢查使用者名稱是否包含中文。如果包含中文，請參考[Windows中文使用者與Rstudio的環境變數調校](https://github.com/wush978/DataScienceAndR/wiki/Windows%E4%B8%AD%E6%96%87%E4%BD%BF%E7%94%A8%E8%80%85%E8%88%87Rstudio%E7%9A%84%E7%92%B0%E5%A2%83%E8%AE%8A%E6%95%B8%E8%AA%BF%E6%A0%A1)做調整，或是另外只使用英文與數字建立新的使用者名稱做操作。
 
 ## 安裝R
 
